@@ -1,0 +1,41 @@
+/* Tailwind custom configuration injected via script tag or compiled css */
+body {
+font-family: 'Plus Jakarta Sans', sans-serif;
+background-color: #FDFBF7;
+color: #2C221E;
+}
+
+/* Custom Palette Rules for Tailwind Fallbacks */
+.bg-coffee-50 { background-color: #FDFBF7; }
+.bg-coffee-100 { background-color: #F4EFEA; }
+.bg-coffee-200 { background-color: #E6DDD2; }
+.bg-coffee-800 { background-color: #4A3B32; }
+.bg-coffee-900 { background-color: #2C221E; }
+
+.text-coffee-50 { color: #FDFBF7; }
+.text-coffee-200 { color: #E6DDD2; }
+.text-coffee-400 { color: #A89B91; }
+.text-coffee-600 { color: #8C6D53; }
+.text-coffee-700 { color: #69513D; }
+.text-coffee-800 { color: #4A3B32; }
+.text-coffee-900 { color: #2C221E; }
+
+.border-coffee-100 { border-color: #F4EFEA; }
+.border-coffee-200 { border-color: #E6DDD2; }
+.border-coffee-700 { border-color: #69513D; }
+.border-coffee-800 { border-color: #4A3B32; }
+
+/* Custom Scrollbar Styling */
+::-webkit-scrollbar {
+width: 8px;
+}
+::-webkit-scrollbar-track {
+background: #F4EFEA;
+}
+::-webkit-scrollbar-thumb {
+background: #8C6D53;
+border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+background: #4A3B32;
+}

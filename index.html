@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Nusantara - Secangkir Kehangatan dari Petani Lokal</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- External Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-coffee-50 text-coffee-900 antialiased selection:bg-coffee-800 selection:text-coffee-50">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-coffee-50/90 backdrop-blur-md border-b border-coffee-200 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 rounded-full bg-coffee-800 flex items-center justify-center text-coffee-50 shadow-md group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-mug-hot text-lg"></i>
+                </div>
+                <span class="font-serif text-2xl font-bold tracking-tight text-coffee-900">KopiNusantara</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8 font-medium text-sm">
+                <a href="#tentang" class="hover:text-amber-700 transition-colors">Tentang Kami</a>
+                <a href="#produk" class="hover:text-amber-700 transition-colors">Produk Unggulan</a>
+                <a href="#keunggulan" class="hover:text-amber-700 transition-colors">Keunggulan</a>
+                <a href="#testimoni" class="hover:text-amber-700 transition-colors">Testimoni</a>
+            </div>
+
+            <!-- CTA Button Desktop -->
+            <div class="hidden md:block">
+                <a href="#produk" class="px-5 py-2.5 rounded-full bg-coffee-800 text-coffee-50 text-sm font-semibold shadow-sm hover:bg-coffee-900 transition-all hover:shadow">
+                    Pesan Sekarang
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-btn" aria-label="Buka Menu" class="md:hidden text-coffee-900 focus:outline-none p-2">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-coffee-100 border-b border-coffee-200 px-6 py-4 space-y-3 shadow-lg">
+            <a href="#tentang" class="block text-sm font-medium py-1 hover:text-amber-700 mobile-link">Tentang Kami</a>
+            <a href="#produk" class="block text-sm font-medium py-1 hover:text-amber-700 mobile-link">Produk Unggulan</a>
+            <a href="#keunggulan" class="block text-sm font-medium py-1 hover:text-amber-700 mobile-link">Keunggulan</a>
+            <a href="#testimoni" class="block text-sm font-medium py-1 hover:text-amber-700 mobile-link">Testimoni</a>
+            <div class="pt-2">
+                <a href="#produk" class="block text-center w-full py-2.5 rounded-full bg-coffee-800 text-coffee-50 text-sm font-semibold shadow mobile-link">
+                    Pesan Sekarang
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-center md:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-coffee-200/60 text-coffee-800 text-xs font-semibold tracking-wide uppercase">
+                        <i class="fa-solid fa-seedling text-amber-700"></i> 100% Biji Kopi Asli Petani Lokal
+                    </div>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-coffee-900 leading-tight">
+                        Secangkir Kebaikan, <br><span class="italic font-normal text-amber-800">Hangatkan Harimu</span>
+                    </h1>
+                    <p class="text-coffee-600 text-base sm:text-lg max-w-xl mx-auto md:mx-0 font-light leading-relaxed">
+                        Nikmati cita rasa kopi pilihan langsung dari dataran tinggi Nusantara. Dipanggang dengan presisi tinggi untuk menghasilkan aroma dan kenikmatan sejati di setiap tegukan.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-4">
+                        <a href="#produk" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-coffee-800 text-coffee-50 font-semibold text-sm shadow-md hover:bg-coffee-900 transition-all text-center flex items-center justify-center gap-2">
+                            <span>Jelajahi Menu</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                        <a href="#tentang" class="w-full sm:w-auto px-8 py-3.5 rounded-full border border-coffee-800/30 text-coffee-900 font-semibold text-sm hover:bg-coffee-100/50 transition-all text-center">
+                            Cerita Kami
+                        </a>
+                    </div>
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-coffee-200/60 max-w-md mx-auto md:mx-0">
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-coffee-900">15+</p>
+                            <p class="text-xs text-coffee-600">Mitra Petani</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-coffee-900">100%</p>
+                            <p class="text-xs text-coffee-600">Arabica & Robusta</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-coffee-900">4.9</p>
+                            <p class="text-xs text-coffee-600">Rating Pelanggan</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Hero Image Grid -->
+                <div class="relative flex justify-center">
+                    <div class="absolute -inset-2 bg-gradient-to-tr from-coffee-200 to-amber-100 rounded-3xl transform rotate-3 filter blur-sm opacity-70"></div>
+                    <div class="relative w-full max-w-md bg-white p-4 rounded-3xl shadow-xl border border-coffee-200">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&q=80&w=800" alt="Secangkir Kopi Latte" class="w-full h-80 sm:h-96 object-cover rounded-2xl shadow-inner">
+                        <div class="absolute bottom-8 left-8 right-8 bg-white/90 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-coffee-100 flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center text-amber-800">
+                                    <i class="fa-solid fa-award"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-coffee-600 font-medium">Pilihan Terbaik</p>
+                                    <p class="text-sm font-bold text-coffee-900">Gayo Mandheling Reserve</p>
+                                </div>
+                            </div>
+                            <span class="px-3 py-1 bg-coffee-800 text-coffee-50 text-xs font-bold rounded-full">Rp 85rb</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Kami / Business Description -->
+    <section id="tentang" class="py-20 bg-coffee-100/50 border-y border-coffee-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&q=80&w=800" alt="Biji Kopi Sangrai" class="w-full h-80 sm:h-[420px] object-cover rounded-3xl shadow-lg">
+                    <div class="absolute -bottom-6 -right-6 bg-coffee-800 text-coffee-50 p-6 rounded-2xl shadow-xl hidden sm:block max-w-xs">
+                        <p class="font-serif text-lg italic font-semibold mb-1">“Dari biji pilihan, tersaji kehangatan sejati.”</p>
+                        <p class="text-xs text-coffee-200">- Founder KopiNusantara</p>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100/60 px-3 py-1.5 rounded-full">Tentang Kami</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-coffee-900">
+                        Dedikasi untuk Cita Rasa Kopi Lokal Berkualitas Tinggi
+                    </h2>
+                    <p class="text-coffee-600 leading-relaxed font-light text-sm sm:text-base">
+                        KopiNusantara lahir dari kecintaan mendalam terhadap kekayaan alam Indonesia. Kami bekerja langsung secara berkelanjutan dengan petani lokal di Aceh, Toraja, Bali, dan Jawa untuk memilih biji kopi terbaik yang dipanen pada tingkat kematangan optimal.
+                    </p>
+                    <p class="text-coffee-600 leading-relaxed font-light text-sm sm:text-base">
+                        Setiap batch biji kopi dipanggang (roasted) dengan ketelitian tinggi oleh roaster profesional kami untuk menghadirkan keseimbangan aroma, keasaman, dan body yang memanjakan lidah para penikmat kopi sejati.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-8 h-8 rounded-full bg-coffee-200 flex items-center justify-center text-coffee-800 flex-shrink-0 mt-1">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-coffee-900">Fair Trade</h4>
+                                <p class="text-xs text-coffee-600 mt-0.5">Mendukung kesejahteraan petani lokal.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-8 h-8 rounded-full bg-coffee-200 flex items-center justify-center text-coffee-800 flex-shrink-0 mt-1">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-coffee-900">Freshly Roasted</h4>
+                                <p class="text-xs text-coffee-600 mt-0.5">Disangrai berkala demi kesegaran aroma.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produk Unggulan -->
+    <section id="produk" class="py-20 md:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-10">
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100/60 px-3 py-1.5 rounded-full">Katalog Pilihan</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-coffee-900">Produk Unggulan Kami</h2>
+                <p class="text-coffee-600 text-sm sm:text-base font-light">Pilih varian biji kopi atau bubuk favorit Anda untuk menemani hari-hari produktif Anda.</p>
+            </div>
+
+            <!-- Interactive Search & Filter Control -->
+            <div class="max-w-3xl mx-auto mb-12 flex flex-col sm:flex-row gap-4 items-center justify-between bg-white p-3 rounded-2xl border border-coffee-200 shadow-sm">
+                <!-- Search Input -->
+                <div class="relative w-full sm:w-1/2">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 transform -translate-y-1/2 text-coffee-600 text-xs"></i>
+                    <input type="text" id="search-input" placeholder="Cari nama kopi atau rasa..." class="w-full pl-9 pr-4 py-2 rounded-xl text-xs bg-coffee-50 border border-coffee-200 focus:outline-none focus:ring-2 focus:ring-coffee-800">
+                </div>
+                <!-- Filter Buttons -->
+                <div class="flex items-center gap-2 w-full sm:w-auto justify-center">
+                    <button id="filter-all" data-category="all" class="filter-btn active-filter px-4 py-2 rounded-xl text-xs font-semibold bg-coffee-800 text-coffee-50 transition-all">Semua</button>
+                    <button id="filter-arabica" data-category="Arabica" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-coffee-100 text-coffee-800 hover:bg-coffee-200 transition-all">Arabica</button>
+                    <button id="filter-blend" data-category="Blend" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-coffee-100 text-coffee-800 hover:bg-coffee-200 transition-all">Blend</button>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-3xl p-5 shadow-sm hover:shadow-xl transition-all duration-300 border border-coffee-200/80 flex flex-col justify-between group" data-category="Arabica" data-name="Gayo Mandheling" data-notes="dark chocolate earthy spices">
+                    <div>
+                        <div class="relative overflow-hidden rounded-2xl mb-4 bg-coffee-100 aspect-square">
+                            <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&q=80&w=600" alt="Gayo Mandheling" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-coffee-900/80 backdrop-blur-sm text-coffee-50 text-[10px] font-semibold px-2.5 py-1 rounded-full">Arabica</span>
+                        </div>
+                        <div class="flex items-center justify-between mb-1">
+                            <h3 class="font-serif font-bold text-lg text-coffee-900">Gayo Mandheling</h3>
+                            <div class="flex items-center text-amber-500 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <span class="ml-1 text-coffee-900 font-semibold">4.9</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-coffee-600 mb-3 line-clamp-2">Notes: Dark chocolate, earthy spices, dengan aftertaste yang bersih dan lembut.</p>
+                    </div>
+                    <div class="pt-4 border-t border-coffee-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] text-coffee-600 block">250 gram</span>
+                            <span class="font-bold text-coffee-900 text-base">Rp 85.000</span>
+                        </div>
+                        <button class="order-btn px-4 py-2 rounded-full bg-coffee-800 text-coffee-50 text-xs font-semibold hover:bg-coffee-900 transition-colors shadow-sm" data-name="Gayo Mandheling" data-price="85000">
+                            Pesan
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card bg-white rounded-3xl p-5 shadow-sm hover:shadow-xl transition-all duration-300 border border-coffee-200/80 flex flex-col justify-between group" data-category="Arabica" data-name="Toraja Kalosi" data-notes="caramel sweetness citrus floral">
+                    <div>
+                        <div class="relative overflow-hidden rounded-2xl mb-4 bg-coffee-100 aspect-square">
+                            <img src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?auto=format&fit=crop&q=80&w=600" alt="Toraja Kalosi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-coffee-900/80 backdrop-blur-sm text-coffee-50 text-[10px] font-semibold px-2.5 py-1 rounded-full">Arabica</span>
+                        </div>
+                        <div class="flex items-center justify-between mb-1">
+                            <h3 class="font-serif font-bold text-lg text-coffee-900">Toraja Kalosi</h3>
+                            <div class="flex items-center text-amber-500 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <span class="ml-1 text-coffee-900 font-semibold">4.8</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-coffee-600 mb-3 line-clamp-2">Notes: Caramel sweetness, hint of citrus, dan aroma floral yang khas.</p>
+                    </div>
+                    <div class="pt-4 border-t border-coffee-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] text-coffee-600 block">250 gram</span>
+                            <span class="font-bold text-coffee-900 text-base">Rp 90.000</span>
+                        </div>
+                        <button class="order-btn px-4 py-2 rounded-full bg-coffee-800 text-coffee-50 text-xs font-semibold hover:bg-coffee-900 transition-colors shadow-sm" data-name="Toraja Kalosi" data-price="90000">
+                            Pesan
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card bg-white rounded-3xl p-5 shadow-sm hover:shadow-xl transition-all duration-300 border border-coffee-200/80 flex flex-col justify-between group" data-category="Arabica" data-name="Kintamani Bali" data-notes="fruity orange acidity medium body">
+                    <div>
+                        <div class="relative overflow-hidden rounded-2xl mb-4 bg-coffee-100 aspect-square">
+                            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&q=80&w=600" alt="Kintamani Bali" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-coffee-900/80 backdrop-blur-sm text-coffee-50 text-[10px] font-semibold px-2.5 py-1 rounded-full">Arabica</span>
+                        </div>
+                        <div class="flex items-center justify-between mb-1">
+                            <h3 class="font-serif font-bold text-lg text-coffee-900">Kintamani Bali</h3>
+                            <div class="flex items-center text-amber-500 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <span class="ml-1 text-coffee-900 font-semibold">5.0</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-coffee-600 mb-3 line-clamp-2">Notes: Fruity aroma, sweet orange acidity, dengan body medium yang halus.</p>
+                    </div>
+                    <div class="pt-4 border-t border-coffee-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] text-coffee-600 block">250 gram</span>
+                            <span class="font-bold text-coffee-900 text-base">Rp 80.000</span>
+                        </div>
+                        <button class="order-btn px-4 py-2 rounded-full bg-coffee-800 text-coffee-50 text-xs font-semibold hover:bg-coffee-900 transition-colors shadow-sm" data-name="Kintamani Bali" data-price="80000">
+                            Pesan
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card bg-white rounded-3xl p-5 shadow-sm hover:shadow-xl transition-all duration-300 border border-coffee-200/80 flex flex-col justify-between group" data-category="Blend" data-name="Java Preanger" data-notes="brown sugar nutty undertones">
+                    <div>
+                        <div class="relative overflow-hidden rounded-2xl mb-4 bg-coffee-100 aspect-square">
+                            <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&q=80&w=600" alt="Java Preanger" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-coffee-900/80 backdrop-blur-sm text-coffee-50 text-[10px] font-semibold px-2.5 py-1 rounded-full">Blend</span>
+                        </div>
+                        <div class="flex items-center justify-between mb-1">
+                            <h3 class="font-serif font-bold text-lg text-coffee-900">Java Preanger</h3>
+                            <div class="flex items-center text-amber-500 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <span class="ml-1 text-coffee-900 font-semibold">4.7</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-coffee-600 mb-3 line-clamp-2">Notes: Brown sugar, nutty undertones, dan tingkat kepahitan yang seimbang.</p>
+                    </div>
+                    <div class="pt-4 border-t border-coffee-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] text-coffee-600 block">250 gram</span>
+                            <span class="font-bold text-coffee-900 text-base">Rp 75.000</span>
+                        </div>
+                        <button class="order-btn px-4 py-2 rounded-full bg-coffee-800 text-coffee-50 text-xs font-semibold hover:bg-coffee-900 transition-colors shadow-sm" data-name="Java Preanger" data-price="75000">
+                            Pesan
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Empty Search Fallback -->
+            <div id="no-products-msg" class="hidden text-center py-12">
+                <i class="fa-solid fa-mug-empty text-4xl text-coffee-600 mb-3"></i>
+                <p class="text-coffee-800 font-semibold text-sm">Varian kopi tidak ditemukan</p>
+                <p class="text-coffee-600 text-xs mt-1">Coba gunakan kata kunci pencarian atau filter lainnya.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keunggulan (Why Choose Us) -->
+    <section id="keunggulan" class="py-20 bg-coffee-800 text-coffee-50 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#D4AF37_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-400 bg-coffee-900/60 px-3 py-1.5 rounded-full">Kenapa Memilih Kami</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-coffee-50">Keunggulan KopiNusantara</h2>
+                <p class="text-coffee-200 text-sm sm:text-base font-light">Kami berkomitmen memberikan kualitas terbaik dari hulu hingga ke cangkir Anda.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-coffee-900/60 border border-coffee-700/60 p-8 rounded-3xl backdrop-blur-sm space-y-4 hover:border-amber-400/50 transition-colors">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-400/10 text-amber-400 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-mountain-sun"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold">100% Asli Daerah Asal</h3>
+                    <p class="text-coffee-200 text-sm font-light leading-relaxed">
+                        Biji kopi murni tanpa campuran, langsung diambil dari perkebunan terbaik di berbagai wilayah Indonesia yang bersertifikat.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-coffee-900/60 border border-coffee-700/60 p-8 rounded-3xl backdrop-blur-sm space-y-4 hover:border-amber-400/50 transition-colors">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-400/10 text-amber-400 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-fire-burner"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold">Disangrai Sesuai Pesanan</h3>
+                    <p class="text-coffee-200 text-sm font-light leading-relaxed">
+                        Proses roasting dilakukan secara berkala untuk menjamin kesegaran aromatik dan cita rasa biji kopi tetap terjaga optimal.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-coffee-900/60 border border-coffee-700/60 p-8 rounded-3xl backdrop-blur-sm space-y-4 hover:border-amber-400/50 transition-colors">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-400/10 text-amber-400 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold">Pemberdayaan Petani</h3>
+                    <p class="text-coffee-200 text-sm font-light leading-relaxed">
+                        Setiap pembelian Anda berkontribusi langsung pada peningkatan taraf hidup dan kesejahteraan petani kopi lokal Nusantara.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni Pelanggan -->
+    <section id="testimoni" class="py-20 md:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100/60 px-3 py-1.5 rounded-full">Testimoni</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-coffee-900">Apa Kata Penikmat Kopi?</h2>
+                <p class="text-coffee-600 text-sm sm:text-base font-light">Pendapat jujur dari para pelanggan setia yang menikmati kopi kami setiap hari.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-coffee-200/80 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 space-x-1 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-coffee-700 text-sm italic leading-relaxed">
+                            "Gayo Mandheling-nya luar biasa! Aromanya harum begitu kantong dibuka, dan rasa dark chocolatenya sangat pas untuk teman kerja di pagi hari."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-coffee-100">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200" alt="Rina Wulandari" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-sm text-coffee-900">Rina Wulandari</h4>
+                            <p class="text-xs text-coffee-600">Coffee Enthusiast & UI Designer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-coffee-200/80 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 space-x-1 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-coffee-700 text-sm italic leading-relaxed">
+                            "Sebagai pemilik cafe kecil, saya selalu langganan biji kopi dari KopiNusantara. Pelanggan saya sangat suka dengan varian Toraja Kalosi."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-coffee-100">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200" alt="Dimas Anggara" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-sm text-coffee-900">Dimas Anggara</h4>
+                            <p class="text-xs text-coffee-600">Pemilik Cafe Lokal</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-coffee-200/80 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 space-x-1 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-coffee-700 text-sm italic leading-relaxed">
+                            "Pengiriman cepat dan packing sangat rapi kedap udara. Biji kopinya benar-benar segar waktu digiling di rumah. Recommended banget!"
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-coffee-100">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200" alt="Siti Rahma" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-sm text-coffee-900">Siti Rahma</h4>
+                            <p class="text-xs text-coffee-600">Ibu Rumah Tangga</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="py-16 bg-gradient-to-r from-coffee-800 to-coffee-900 text-coffee-50 mx-4 sm:mx-8 lg:mx-auto max-w-7xl rounded-3xl mb-20 px-8 text-center relative overflow-hidden shadow-xl">
+        <div class="absolute -right-20 -bottom-20 w-64 h-64 bg-amber-500/10 rounded-full filter blur-2xl"></div>
+        <div class="relative z-10 max-w-2xl mx-auto space-y-6">
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight">Siap Menikmati Secangkir Kopi Terbaik Hari Ini?</h2>
+            <p class="text-coffee-200 text-sm sm:text-base font-light">Pesan sekarang dan rasakan kehangatan biji kopi pilihan langsung di rumah Anda.</p>
+            <div class="flex justify-center pt-2">
+                <a href="#produk" class="px-8 py-3.5 rounded-full bg-amber-500 text-coffee-900 font-bold text-sm shadow-lg hover:bg-amber-400 transition-all">
+                    Pesan Produk Favorit Anda
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-coffee-900 text-coffee-200 pt-16 pb-12 border-t border-coffee-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                <div class="space-y-4 md:col-span-1">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-9 h-9 rounded-full bg-coffee-800 flex items-center justify-center text-coffee-50 shadow-md">
+                            <i class="fa-solid fa-mug-hot"></i>
+                        </div>
+                        <span class="font-serif text-xl font-bold text-coffee-50">KopiNusantara</span>
+                    </div>
+                    <p class="text-xs text-coffee-400 leading-relaxed font-light">
+                        Membawa cita rasa kopi lokal berkualitas tinggi dari petani nusantara langsung ke cangkir Anda.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-serif font-bold text-coffee-50 text-sm mb-4">Navigasi</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#tentang" class="hover:text-amber-400 transition-colors">Tentang Kami</a></li>
+                        <li><a href="#produk" class="hover:text-amber-400 transition-colors">Produk Unggulan</a></li>
+                        <li><a href="#keunggulan" class="hover:text-amber-400 transition-colors">Keunggulan</a></li>
+                        <li><a href="#testimoni" class="hover:text-amber-400 transition-colors">Testimoni</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif font-bold text-coffee-50 text-sm mb-4">Wilayah Asal Kopi</h4>
+                    <ul class="space-y-2.5 text-xs text-coffee-400">
+                        <li>Gayo, Aceh</li>
+                        <li>Toraja, Sulawesi Selatan</li>
+                        <li>Kintamani, Bali</li>
+                        <li>Java Preanger, Jawa Barat</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif font-bold text-coffee-50 text-sm mb-4">Hubungi Kami</h4>
+                    <ul class="space-y-2.5 text-xs text-coffee-400">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-amber-400"></i> Jl. Kopi Raya No. 45, Jakarta Selatan</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-amber-400"></i> +62 812-3456-7890</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-amber-400"></i> halo@kopinusantara.id</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-coffee-800 flex flex-col sm:flex-row items-center justify-between text-xs text-coffee-400">
+                <p>&copy; 2026 KopiNusantara. Hak Cipta Dilindungi.</p>
+                <div class="flex space-x-4 mt-4 sm:mt-0">
+                    <a href="#" aria-label="Instagram" class="hover:text-amber-400 transition-colors"><i class="fa-brands fa-instagram text-base"></i></a>
+                    <a href="#" aria-label="Facebook" class="hover:text-amber-400 transition-colors"><i class="fa-brands fa-facebook text-base"></i></a>
+                    <a href="#" aria-label="WhatsApp" class="hover:text-amber-400 transition-colors"><i class="fa-brands fa-whatsapp text-base"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div id="order-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-coffee-900/60 backdrop-blur-sm hidden p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative border border-coffee-100 transform transition-all">
+            <button id="close-modal-btn" aria-label="Tutup Modal" class="absolute top-5 right-5 text-coffee-400 hover:text-coffee-900 focus:outline-none">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <div class="mb-6">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-2.5 py-1 rounded-full">Formulir Pesanan</span>
+                <h3 id="modal-product-name" class="font-serif text-2xl font-bold text-coffee-900 mt-2">Nama Produk</h3>
+                <p id="modal-product-price" class="text-amber-800 font-bold text-lg mt-0.5">Rp 0</p>
+            </div>
+            <form id="order-form" class="space-y-4">
+                <div>
+                    <label for="cust-name" class="block text-xs font-semibold text-coffee-800 mb-1">Nama Lengkap</label>
+                    <input type="text" id="cust-name" required class="w-full px-4 py-2.5 rounded-xl border border-coffee-200 text-sm focus:outline-none focus:ring-2 focus:ring-coffee-800" placeholder="Masukkan nama Anda">
+                </div>
+                <div>
+                    <label for="cust-phone" class="block text-xs font-semibold text-coffee-800 mb-1">Nomor WhatsApp</label>
+                    <input type="tel" id="cust-phone" required class="w-full px-4 py-2.5 rounded-xl border border-coffee-200 text-sm focus:outline-none focus:ring-2 focus:ring-coffee-800" placeholder="Contoh: 08123456789">
+                </div>
+                <div>
+                    <label for="grind-size" class="block text-xs font-semibold text-coffee-800 mb-1">Jenis Gilingan (Grind Size)</label>
+                    <select id="grind-size" class="w-full px-4 py-2.5 rounded-xl border border-coffee-200 text-sm focus:outline-none focus:ring-2 focus:ring-coffee-800 bg-white">
+                        <option value="Biji Utuh (Whole Bean)">Biji Utuh (Whole Bean)</option>
+                        <option value="Giling Kasar (French Press)">Giling Kasar (French Press / Cold Brew)</option>
+                        <option value="Giling Sedang (V60 / Pour Over)">Giling Sedang (V60 / Pour Over)</option>
+                        <option value="Giling Halus (Espresso / Tubruk)">Giling Halus (Espresso / Tubruk)</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="quantity-input" class="block text-xs font-semibold text-coffee-800 mb-1">Jumlah Kemasan (250g)</label>
+                    <input type="number" min="1" value="1" id="quantity-input" class="w-full px-4 py-2.5 rounded-xl border border-coffee-200 text-sm focus:outline-none focus:ring-2 focus:ring-coffee-800">
+                </div>
+                <div class="pt-2 flex items-center justify-between">
+                    <div>
+                        <span class="text-xs text-coffee-600 block">Total Estimasi</span>
+                        <span id="modal-total-price" class="font-bold text-coffee-900 text-lg">Rp 0</span>
+                    </div>
+                    <button type="submit" class="px-6 py-3 rounded-xl bg-coffee-800 text-coffee-50 font-semibold text-sm hover:bg-coffee-900 transition-colors shadow flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-base text-emerald-400"></i>
+                        <span>Kirim Pesanan</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Toast Notification -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 bg-coffee-900 text-coffee-50 px-6 py-4 rounded-2xl shadow-2xl flex items-center space-x-3 transform translate-y-32 opacity-0 transition-all duration-300 border border-coffee-700">
+        <div class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0">
+            <i class="fa-solid fa-check text-sm"></i>
+        </div>
+        <div>
+            <h4 class="font-bold text-sm">Pesanan Berhasil Disusun!</h4>
+            <p class="text-xs text-coffee-200">Mengarahkan Anda ke WhatsApp...</p>
+        </div>
+    </div>
+
+    <!-- External Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
