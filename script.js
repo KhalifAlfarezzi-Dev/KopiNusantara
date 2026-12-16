@@ -170,7 +170,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     toast.classList.add('translate-y-32', 'opacity-0');
 
                     // Redirect to WhatsApp with pre-filled message
-                    const sellerPhone = '6282283153323';
+                    const sellerPhone = '62895337346455';
                     const textMessage = `Halo KopiNusantara, saya mau pesan:\n\n` +
                         `☕ *Produk*: ${selectedProductName}\n` +
                         `⚙️ *Gilingan*: ${grind}\n` +
